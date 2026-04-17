@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning: **ZephyrRTOS**
 
-- 📫 How to reach me: **dhsjkd (on discord)**
+- 📫 How to reach me: **dhsjkd on discord**
 
 <br>
 
