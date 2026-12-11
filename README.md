@@ -1,9 +1,5 @@
 <h1 align="center">Hi 👋, I'm Joseph</h1>
-<h3 align="center">A high schooler who loves EE and embedded software</h3>
-
-- 🌱 I’m currently learning: **ZephyrRTOS**
-
-- 📫 How to reach me: **dhsjkd on discord**
+<h3 align="center">A high schooler passionate about electrical engineering</h3>
 
 <br>
 
